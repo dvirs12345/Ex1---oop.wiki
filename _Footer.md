@@ -1,0 +1,1 @@
+![gap](file:///C:/Users/user/Desktop/wiki.JPG)
